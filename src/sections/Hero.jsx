@@ -41,7 +41,7 @@ const Hero = () => {
               transition={{ duration: 0.8, ease: "easeOut", delay: 0.4 }}
               className="max-w-440 mb-14 body-1 max-md:mb-10"
             >
-              We designed Bitable AI Video Editor to be an easy to use, quick to
+              We designed Biteable AI Video Editor to be an easy to use, quick to
               learn, and surprisingly powerful.
             </motion.p>
 
